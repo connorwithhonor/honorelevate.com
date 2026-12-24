@@ -46,7 +46,7 @@
 </script>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
-  {"@type":"Question","name":"What variables matter for service business lead scoring?","acceptedAnswer":{"@type":"Answer","text":"Five variables predict bookings accurately: source channel (phone > web chat > form > cold list), service intent (emergency > same-week > planning > info), service area match (inside > buffer > outside), predicted ticket size (replacement > major repair > service call), and customer history (returning > referral > cold). HonorElevate auto-calculates a 0-100 score from these inputs."}},
+  {"@type":"Question","name":"What variables matter for service business lead scoring?","acceptedAnswer":{"@type":"Answer","text":"Five variables are the ones to score first: source channel (phone > web chat > form > cold list), service intent (emergency > same-week > planning > info), service area match (inside > buffer > outside), predicted ticket size (replacement > major repair > service call), and customer history (returning > referral > cold). HonorElevate auto-calculates a 0-100 score from these inputs."}},
   {"@type":"Question","name":"What lead score threshold means a hot lead?","acceptedAnswer":{"@type":"Answer","text":"Score 80-100 = priority queue (high probability to book, often emergency or high-value). Score 50-79 = standard queue. Score below 50 = nurture-only (information gathering, out-of-budget, future planning). Owner gets alerts on 80+ leads."}},
   {"@type":"Question","name":"How does the system know the predicted ticket size?","acceptedAnswer":{"@type":"Answer","text":"During the AI voice agent or web chat conversation, the agent captures service type, system age, and described symptom. The platform maps those inputs to your trained pricing logic. 'AC blowing warm + 12-year-old system' typically scores as repair territory ($400-$800). 'No heat at all + 15-year-old furnace' scores as replacement territory ($8K+)."}}
 ]}
@@ -124,8 +124,10 @@
 
   <div class="quick-answer">
     <div class="label">› Quick Answer</div>
-    <p><strong>Service business lead scoring is simpler than what enterprise software pretends. Five variables predict bookings accurately: source channel, service intent, service area match, predicted ticket size, and customer history.</strong> HonorElevate auto-calculates a 0-100 score the instant a lead enters the system. Score 80+ routes to priority queue with owner alerts. Score 50-79 to standard. Below 50 to nurture-only. No spreadsheets. No manual scoring meetings. The math runs in the background and the right leads get the right attention.</p>
+    <p><strong>Service business lead scoring is simpler than what enterprise software pretends. Five variables are the ones to score first: source channel, service intent, service area match, predicted ticket size, and customer history.</strong> HonorElevate auto-calculates a 0-100 score the instant a lead enters the system. Score 80+ routes to priority queue with owner alerts. Score 50-79 to standard. Below 50 to nurture-only. No spreadsheets. No manual scoring meetings. The math runs in the background and the right leads get the right attention.</p>
   </div>
+
+  <p style="font-size:.92rem;margin:14px 0 26px;"><strong>About the numbers:</strong> percentages in this post are planning estimates unless a source is named. Trust your own call log first.</p>
 
   <div class="tldr">
     <h3>TL;DR</h3>
@@ -142,7 +144,7 @@
 
   <article class="post-body">
 
-    <p>Enterprise sales software treats lead scoring like a science experiment with 47 input variables and machine learning. Service businesses do not need any of that. Five variables explain almost all the variance in whether a lead actually books. This post walks through each variable, how the score gets calculated, and how the priority queue works in practice.</p>
+    <p>Enterprise sales software treats lead scoring like a science experiment with 47 input variables and machine learning. Service businesses do not need any of that. I'd start with five variables. This post walks through each variable, how the score gets calculated, and how the priority queue works in practice.</p>
 
     <h2>Why service business lead scoring is <em>different</em></h2>
 
@@ -313,7 +315,7 @@
 
     <ul>
       <li><strong>It does not replace judgment.</strong> Score 75 from a customer who is being rude or asking sketchy questions still deserves the owner's instinct. Score 30 from a long-term customer making a small request still deserves attention.</li>
-      <li><strong>It does not predict every individual lead.</strong> Aggregate accuracy is high. Individual leads can defy the score (low-score leads sometimes become huge customers, high-score leads sometimes ghost). The point is to route attention proportionally to the aggregate likelihood.</li>
+      <li><strong>It does not predict every individual lead.</strong> It gives you an order to call in. Individual leads can defy the score (low-score leads sometimes become huge customers, high-score leads sometimes ghost). The point is to route attention proportionally to the aggregate likelihood.</li>
       <li><strong>It does not change conversion rates.</strong> Scoring is triage, not magic. The conversion improvement comes from better-allocated attention, not from the score itself.</li>
     </ul>
 
@@ -339,7 +341,7 @@
     <h2>FAQ <em>·</em> Lead Scoring</h2>
     <details open>
       <summary>How accurate is the auto-calculated score?</summary>
-      <div class="a">Aggregate accuracy is 85-90% on identifying high-vs-low booking probability. Individual variance is normal. The score is a triage tool, not an oracle. Patterns emerge over the first 90 days as we tune weights for your specific customer base.</div>
+      <div class="a">I don't have a measured accuracy number to give you. Compare your scores with your booked jobs after 30 days. Individual variance is normal. The score is a triage tool, not an oracle. Patterns emerge over the first 90 days as we tune weights for your specific customer base.</div>
     </details>
     <details>
       <summary>Can I manually override the score?</summary>
@@ -366,7 +368,7 @@
       <a href="/blog/8-stage-pipeline-books-jobs/" class="read-next-card">
         <div class="arrow">› Series 5 · Spoke</div>
         <h3>From New Lead to Closed Won: The 8-Stage Pipeline That Books Jobs</h3>
-        <p>A real-shape walk through every stage with a single deal.</p>
+        <p>An example walk through every stage with a single deal.</p>
       </a>
     </div>
   </section>
