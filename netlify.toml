@@ -28,6 +28,17 @@
 [build.processing.html]
   pretty_urls = true
 
+# Second copy (2026-12-23, Connor: "Fix all six"). honorelevate.com is served by
+# Cloudflare from this repo; the plain Netlify address still showed the same site.
+# Send it to the real address, same page. Matches that one host name only, so
+# deploy-specific addresses (<id>--honorelevate.netlify.app) keep working.
+# Undo: delete this block.
+[[redirects]]
+  from = "https://honorelevate.netlify.app/*"
+  to = "https://honorelevate.com/:splat"
+  status = 301
+  force = true
+
 # Don't publish project-internal docs even if they get committed
 [[redirects]]
   from = "/CLAUDE.md"
