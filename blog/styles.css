@@ -242,3 +242,5 @@ footer{background:var(--navy-deep);border-top:none;padding:56px 0 28px;margin-to
   .footer-grid{grid-template-columns:1fr}
   .post-meta{gap:12px;font-size:.82rem}
 }
+/* Wide tables slide inside their own box on phones, not the whole page */
+@media (max-width:640px){.post-body table{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch}}
