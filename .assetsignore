@@ -1,5 +1,6 @@
 .git
 .github
+.wrangler
 .claude
 _archive
 CLAUDE.md
