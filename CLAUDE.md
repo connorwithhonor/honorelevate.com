@@ -1,9 +1,8 @@
 # honorelevate.com
 
-## Deploy — git is canonical (since 2026-05-21)
-- **Netlify ID:** 5da3f1cf-bc55-44bd-b804-fa25ffbf9aac
-- **Deploy mechanism:** auto-deploy from this repo's `main` branch via `.github/workflows/deploy.yml`. Push = deploy.
+## Deploy: Cloudflare Workers Static Assets (migrated 2026-12-31)
+- **Cloudflare Worker:** `site-honorelevate` (`wrangler.jsonc`, `cf-worker.js`, `_headers`, `_redirects`)
+- **Retired Netlify ID:** 5da3f1cf-bc55-44bd-b804-fa25ffbf9aac (`.github/workflows/deploy.yml` retired 2026-12-31 after Cloudflare cutover)
 - **Snapshot-API uploads are FORBIDDEN.** See `claude-memory/connor-own-sites-git-canonical.md`.
-- **Build config:** `netlify.toml` at repo root. HTML post-processing disabled.
 
 See `claude-memory/connor-own-sites-git-canonical.md` for the full policy.
