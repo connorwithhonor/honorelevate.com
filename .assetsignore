@@ -1,0 +1,12 @@
+.git
+.github
+.claude
+_archive
+CLAUDE.md
+README*
+netlify
+netlify.toml
+tools
+wrangler.jsonc
+cf-worker.js
+.assetsignore
