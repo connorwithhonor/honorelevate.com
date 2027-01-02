@@ -73,6 +73,9 @@ const SEC_HEADERS = {
 export default {
   async fetch(req, env) {
     const url = new URL(req.url);
+    if (url.pathname === "/start" || url.pathname === "/start/") {
+      return Response.redirect("https://hireaivoice.com/start/", 301);
+    }
     if (url.hostname === "www.honorelevate.com") {
       return Response.redirect("https://honorelevate.com" + url.pathname + url.search, 301);
     }
